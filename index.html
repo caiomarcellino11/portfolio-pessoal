@@ -1,165 +1,888 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
+    <head>
+        <!-- CONFIGURAÇÕES DO DOCUMENTO -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#101010">
+        <meta
+            name="description"
+            content="Portfólio pessoal de Caio Martins, estudante do SESI-SP e do curso técnico em Desenvolvimento de Sistemas no SENAI, com foco em Back-End."
+        >
+        <title>Caio Martins | Portfólio</title>
 
-<head>
+        <!-- Arquivo de estilização -->
+        <link href="css/style.css" rel="stylesheet">
 
-    <!-- Permite utilizar acentos e caracteres especiais -->
-    <meta charset="UTF-8">
+        <!-- Arquivo de funcionalidades JavaScript -->
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
+        <header class="header">
+            <div class="container header-container">
+                <!-- Logotipo -->
+                <a class="logo" href="#inicio">CM<span>.</span></a>
 
-    <!-- Configura a página para diferentes tamanhos de tela -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <!-- Menu principal -->
+                <nav class="navbar" aria-label="Menu principal">
+                    <ul class="nav-list">
+                        <li>
+                            <a href="#sobre">Sobre</a>
+                        </li>
+                        <li>
+                            <a href="#habilidades">Stack</a>
+                        </li>
+                        <li>
+                            <a href="#formacao">Formação</a>
+                        </li>
+                        <li>
+                            <a href="#projetos">Projetos</a>
+                        </li>
+                        <li>
+                            <a href="#interesses">Interesses</a>
+                        </li>
+                        <li>
+                            <a href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
 
-    <!-- Descrição do site para mecanismos de busca -->
-    <meta name="description"
-          content="Portfólio pessoal de Caio Martins, estudante de Desenvolvimento de Sistemas com foco em Back-End.">
+                <!-- Download do currículo -->
+                <a class="header-github" href="curriculo/caio-m-marcellino.pdf" download="caio-m-marcellino.pdf">Currículo ↓</a>
+            </div>
+        </header>
 
-    <!-- Título apresentado na aba do navegador -->
-    <title>Caio Martins | Portfólio</title>
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main>
+            <!-- HERO - APRESENTAÇÃO INICIAL -->
+            <section id="inicio" class="hero">
+                <div class="container hero-container">
+                    <!-- Conteúdo textual -->
+                    <div class="hero-content">
+                        <span class="hero-badge">SESI · SENAI</span>
+                        <h1>Caio Martins<span>.</span></h1>
+                        <p class="hero-subtitle">Desenvolvimento Back-End</p>
+                        <p class="hero-description">Estudo no SESI e faço o curso técnico em Desenvolvimento de Sistemas no SENAI. Meu foco é Back-End, APIs REST e bancos de dados. Gosto de aplicar o que aprendo em projetos práticos.</p>
 
-    <!-- Conexão com o arquivo CSS -->
-    <link rel="stylesheet" href="css/style.css">
+                        <!-- Botões principais -->
+                        <div class="hero-buttons">
+                            <a class="btn btn-primary" href="#projetos">Ver meus projetos</a>
+                            <a
+                                class="btn btn-dark"
+                                href="curriculo/caio-m-marcellino.pdf"
+                                download="caio-m-marcellino.pdf"
+                            >Baixar currículo</a>
+                        </div>
 
-    <!-- Conexão com o arquivo JavaScript -->
-    <script src="js/script.js" defer></script>
+                        <!-- Disponibilidade profissional -->
+                        <div class="hero-status">
+                            <span class="status-indicator" aria-hidden="true"></span>
+                            <span>Em busca de estágio em TI</span>
+                        </div>
+                    </div>
 
-</head>
+                    <!-- Fotografia pessoal -->
+                    <div class="hero-image">
+                        <img
+                            class="profile-photo"
+                            src="images/perfil/caio-perfil.jpg"
+                            alt="Foto de perfil de Caio Martins"
+                            width="400"
+                            height="400"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+            </section>
 
-<body>
+            <!-- SOBRE MIM -->
+            <section id="sobre" class="about">
+                <div class="container">
+                    <!-- Cabeçalho da seção -->
+                    <div class="section-header">
+                        <span class="section-label">01 — Sobre mim</span>
+                        <h2>Sobre mim</h2>
+                        <span class="section-divider" aria-hidden="true"></span>
+                    </div>
 
-    <!-- =====================================
-         CABEÇALHO E MENU DE NAVEGAÇÃO
-    ====================================== -->
+                    <!-- Biografia preparada para CSS Columns -->
+                    <div class="about-text">
+                        <p>Sou estudante de Desenvolvimento de Sistemas no SENAI e do Ensino Médio no SESI. Durante o curso, comecei a desenvolver aplicações em PHP e a trabalhar com bancos de dados relacionais.</p>
+                        <p>Nos meus projetos, busco entender como uma API funciona, como organizar o código e como testar as funcionalidades. O Sistema APR é um exemplo de como venho aplicando esses conhecimentos em equipe.</p>
+                        <p>Atualmente estudo Laravel, segurança de aplicações e testes automatizados. Busco uma oportunidade de estágio para ganhar experiência e continuar aprendendo.</p>
+                    </div>
+                </div>
+            </section>
 
-    <header class="header">
+            <!-- STACK E FERRAMENTAS -->
+            <section id="habilidades" class="skills">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-label">02 — Stack e ferramentas</span>
+                        <h2>Tecnologias</h2>
+                        <span class="section-divider" aria-hidden="true"></span>
+                    </div>
 
-        <!-- Container responsável pelo alinhamento do cabeçalho -->
-        <div class="container header-container">
+                    <!-- Grid de habilidades: ícones decorativos e nomes sempre visíveis. -->
+                    <div class="skills-grid">
+                        <!-- BACK-END -->
+                        <article class="skill-card">
+                            <h3>Back-End</h3>
+                            <p>APIs, autenticação e lógica de negócio.</p>
+                            <ul class="skill-list">
+                                <li>
+                                    <span class="tech-icon tech-php" aria-hidden="true"></span>
+                                    <span>PHP</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-laravel" aria-hidden="true"></span>
+                                    <span>Laravel</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="tech-icon tech-generic tech-sanctum"
+                                        aria-hidden="true"
+                                        fill="none"
+                                        focusable="false"
+                                        stroke="currentColor"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="1.7"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path d="M12 3 20 6v6c0 4-3 7-8 9-5-2-8-5-8-9V6z"></path>
+                                        <path d="m8 12 3 3 5-6"></path>
+                                    </svg>
+                                    <span>Laravel Sanctum</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="tech-icon tech-generic tech-rest"
+                                        aria-hidden="true"
+                                        fill="none"
+                                        focusable="false"
+                                        stroke="currentColor"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="1.7"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"></path>
+                                    </svg>
+                                    <span>APIs REST</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="tech-icon tech-generic tech-pdo"
+                                        aria-hidden="true"
+                                        fill="none"
+                                        focusable="false"
+                                        stroke="currentColor"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="1.7"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                                        <path d="M4 5v7c0 2 4 3 8 3m8-10v5M4 12v7c0 2 4 3 8 3m3-7h7m-3-3 3 3-3 3"></path>
+                                    </svg>
+                                    <span>PDO</span>
+                                </li>
+                            </ul>
+                        </article>
 
-            <!-- Logotipo do portfólio -->
-            <a href="#inicio" class="logo">
-                CM<span>.</span>
-            </a>
+                        <!-- FRONT-END -->
+                        <article class="skill-card">
+                            <h3>Front-End</h3>
+                            <p>Interfaces web responsivas.</p>
+                            <ul class="skill-list">
+                                <li>
+                                    <span class="tech-icon tech-html5" aria-hidden="true"></span>
+                                    <span>HTML5</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-css3" aria-hidden="true"></span>
+                                    <span>CSS3</span>
+                                </li>
+                            </ul>
+                        </article>
 
-            <!-- Menu principal de navegação -->
-            <nav class="navbar" aria-label="Menu principal">
+                        <!-- BANCO DE DADOS -->
+                        <article class="skill-card">
+                            <h3>Banco de Dados</h3>
+                            <p>Modelagem e consultas relacionais.</p>
+                            <ul class="skill-list">
+                                <li>
+                                    <svg
+                                        class="tech-icon tech-generic tech-sql"
+                                        aria-hidden="true"
+                                        fill="none"
+                                        focusable="false"
+                                        stroke="currentColor"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="1.7"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                                        <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"></path>
+                                    </svg>
+                                    <span>SQL</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-postgresql" aria-hidden="true"></span>
+                                    <span>PostgreSQL</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-sqlite" aria-hidden="true"></span>
+                                    <span>SQLite</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-mysql" aria-hidden="true"></span>
+                                    <span>MySQL</span>
+                                </li>
+                            </ul>
+                        </article>
 
-                <!-- Lista de links de navegação -->
-                <ul class="nav-list">
+                        <!-- FERRAMENTAS E QUALIDADE -->
+                        <article class="skill-card">
+                            <h3>Ferramentas e Qualidade</h3>
+                            <p>Versionamento, testes e deploy.</p>
+                            <ul class="skill-list">
+                                <li>
+                                    <span class="tech-icon tech-git" aria-hidden="true"></span>
+                                    <span>Git</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-github" aria-hidden="true"></span>
+                                    <span>GitHub</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-vscode" aria-hidden="true"></span>
+                                    <span>Visual Studio Code</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-composer" aria-hidden="true"></span>
+                                    <span>Composer</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="tech-icon tech-generic tech-phpunit"
+                                        aria-hidden="true"
+                                        fill="none"
+                                        focusable="false"
+                                        stroke="currentColor"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="1.7"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <rect height="18" rx="3" width="18" x="3" y="3"></rect>
+                                        <path d="m7 12 3 3 7-7"></path>
+                                    </svg>
+                                    <span>PHPUnit</span>
+                                </li>
+                                <li>
+                                    <span class="tech-icon tech-docker" aria-hidden="true"></span>
+                                    <span>Docker</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="tech-icon tech-generic tech-render"
+                                        aria-hidden="true"
+                                        fill="none"
+                                        focusable="false"
+                                        stroke="currentColor"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="1.7"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path d="M7 18a5 5 0 1 1 .8-9.9 6 6 0 0 1 11.6 2.1A4 4 0 0 1 18 18H7z"></path>
+                                        <path d="M12 16V10m-3 3 3-3 3 3"></path>
+                                    </svg>
+                                    <span>Render</span>
+                                </li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
 
-                    <li>
-                        <a href="#sobre">Sobre</a>
-                    </li>
+            <!-- FORMAÇÃO ACADÊMICA -->
+            <section id="formacao" class="education">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-label">03 — Formação acadêmica</span>
+                        <h2>Formação</h2>
+                        <span class="section-divider" aria-hidden="true"></span>
+                    </div>
 
-                    <li>
-                        <a href="#habilidades">Stack</a>
-                    </li>
+                    <!-- Linha do tempo -->
+                    <div class="education-timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-marker" aria-hidden="true"></span>
 
-                    <li>
-                        <a href="#formacao">Formação</a>
-                    </li>
+                            <article class="education-card">
+                                <!-- Identificação da formação -->
+                                <div class="education-header">
+                                    <div class="education-institution">
+                                        <h3>SENAI</h3>
+                                        <p>Formação técnica</p>
+                                    </div>
+                                    <span class="education-status">Em andamento</span>
+                                </div>
 
-                    <li>
-                        <a href="#projetos">Projetos</a>
-                    </li>
+                                <!-- Nome do curso -->
+                                <h4 class="education-course">Técnico em Desenvolvimento de Sistemas</h4>
 
-                    <li>
-                        <a href="#contato">Contato</a>
-                    </li>
+                                <!-- Data de conclusão -->
+                                <p class="education-period">Conclusão prevista: <time datetime="2027-12">Dezembro de 2027</time></p>
+                                <p class="education-description">Formação voltada ao desenvolvimento de software, programação, bancos de dados, arquitetura de aplicações e boas práticas de desenvolvimento.</p>
 
-                </ul>
+                                <!-- Conhecimentos adquiridos -->
+                                <div class="education-knowledge">
+                                    <h5>Principais conhecimentos</h5>
+                                    <ul class="education-list">
+                                        <li>Lógica de programação</li>
+                                        <li>Desenvolvimento Back-End</li>
+                                        <li>Desenvolvimento Front-End</li>
+                                        <li>Banco de dados</li>
+                                        <li>APIs REST</li>
+                                        <li>Arquitetura MVC</li>
+                                        <li>Testes de software</li>
+                                        <li>Segurança de software</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
 
-            </nav>
+                        <!-- Formação escolar: proposta institucional do SESI-SP -->
+                        <div class="timeline-item">
+                            <span class="timeline-marker" aria-hidden="true"></span>
 
-            <!-- Link externo para o perfil do GitHub -->
-            <a href="https://github.com/caiomarcellino11"
-               class="header-github"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub
-            </a>
+                            <article class="education-card">
+                                <div class="education-header">
+                                    <div class="education-institution">
+                                        <h3>SESI-SP</h3>
+                                        <p>Serviço Social da Indústria · Formação escolar</p>
+                                    </div>
+                                    <span class="education-status">Em andamento</span>
+                                </div>
+                                <h4 class="education-course">Ensino Médio</h4>
+                                <p class="education-description">O Ensino Médio do SESI-SP combina a formação geral com uma proposta integradora, articulada à educação profissional do SENAI-SP. A proposta valoriza autonomia, argumentação, empreendedorismo e preparação para escolhas acadêmicas e profissionais.</p>
+                                <p class="education-description">Na minha trajetória, essa formação complementa os estudos técnicos de Desenvolvimento de Sistemas e contribui para conectar os conhecimentos escolares à resolução de problemas.</p>
+                                <div class="education-knowledge">
+                                    <h5>Competências valorizadas na formação</h5>
+                                    <ul class="education-list">
+                                        <li>Pensamento crítico</li>
+                                        <li>Argumentação</li>
+                                        <li>Autonomia</li>
+                                        <li>Raciocínio lógico</li>
+                                        <li>Empreendedorismo</li>
+                                        <li>Resolução de problemas</li>
+                                    </ul>
+                                </div>
+                                <a
+                                    class="education-source"
+                                    href="https://www.sesisp.org.br/educacao/novo-ensino-medio"
+                                    rel="noopener noreferrer"
+                                    target="_blank"
+                                >Conheça a proposta educacional do SESI-SP ↗</a>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-        </div>
+            <!-- PORTFÓLIO DE PROJETOS -->
+            <section id="projetos" class="projects">
+                <div class="container">
+                    <!-- Cabeçalho geral dos projetos -->
+                    <div class="section-header">
+                        <span class="section-label">04 — Portfólio</span>
+                        <h2>Projetos</h2>
+                        <span class="section-divider" aria-hidden="true"></span>
+                        <p class="section-description">Projetos acadêmicos e pessoais que desenvolvi durante minha formação.</p>
+                    </div>
 
-    </header>
+                    <!-- PROJETO PRINCIPAL - SISTEMA APR -->
+                    <div class="project-deck" aria-label="Projetos em destaque" tabindex="0">
+                        <article class="featured-project">
+                            <!-- Identificação do projeto principal -->
+                            <div class="featured-project-header">
+                                <span class="featured-badge">Projeto principal</span>
+                                <time datetime="2026">2026</time>
+                            </div>
 
-    <!-- =====================================
-         CONTEÚDO PRINCIPAL
-    ====================================== -->
+                            <!-- Apresentação e galeria do projeto -->
+                            <h3>Sistema de Gestão e Emissão de APR</h3>
+                            <p class="project-category">Projeto acadêmico em equipe — SENAI Americana</p>
+                            <p class="project-description">Aplicação web para organizar e emitir Análises Preliminares de Risco (APR), desenvolvida em equipe no SENAI.</p>
+                            <p class="project-description">O sistema permite cadastrar clientes, consultar ambientes e modelos de riscos, criar, editar e reutilizar APRs, além de emitir documentos para impressão ou exportação em PDF pelo navegador.</p>
+                            <div class="project-links">
+                                <a
+                                    class="btn btn-primary"
+                                    href="https://sistema-apr.onrender.com/"
+                                    rel="noopener noreferrer"
+                                    target="_blank"
+                                >Acessar demonstração</a>
+                                <a
+                                    class="btn btn-secondary"
+                                    href="https://github.com/caiomarcellino11/sistema-apr"
+                                    rel="noopener noreferrer"
+                                    target="_blank"
+                                >Ver repositório</a>
+                            </div>
+                            <div class="project-gallery" data-carousel="apr" data-carousel-title="Sistema APR">
+                                <h4>Conheça o sistema</h4>
+                                <p class="gallery-description">Explore as capturas do sistema. Use as setas ou miniaturas para navegar e clique na imagem para ampliá-la.</p>
+                                <div class="gallery-grid">
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/dashboard.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/dashboard.png"
+                                                alt="Dashboard principal do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Dashboard principal</strong>
+                                            <span>Gerenciamento e consulta de APRs.</span>
+                                        </figcaption>
+                                    </figure>
 
-    <main>
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/login.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/login.png"
+                                                alt="Interface de autenticação do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Interface de autenticação</strong>
+                                            <span>Tela de acesso ao sistema.</span>
+                                        </figcaption>
+                                    </figure>
 
-       <!-- =====================================
-         HERO - APRESENTAÇÃO INICIAL
-    ====================================== -->
-    <section id="inicio" class="hero">
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/criar-apr.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/criar-apr.png"
+                                                alt="Criação de APR do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Criação de APR</strong>
+                                            <span>Registro das informações da análise.</span>
+                                        </figcaption>
+                                    </figure>
 
-        <!-- container principal da apresentação -->
-         <div class="container header-container">
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/catalogo.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/catalogo.png"
+                                                alt="Catálogo do sistema do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Catálogo do sistema</strong>
+                                            <span>Consulta das informações catalogadas.</span>
+                                        </figcaption>
+                                    </figure>
 
-            <!-- conteudo textual da HERO -->
-             <div class="hero-badge">
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/impressao.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/impressao.png"
+                                                alt="Emissão do documento do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Emissão do documento</strong>
+                                            <span>Impressão e exportação em PDF.</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                            <div class="featured-project-image print-project-cover">
+                                <div class="browser-window">
+                                    <div class="browser-toolbar" aria-hidden="true">
+                                        <div class="browser-controls">
+                                            <span class="browser-dot dot-red"></span>
+                                            <span class="browser-dot dot-yellow"></span>
+                                            <span class="browser-dot dot-green"></span>
+                                        </div>
+                                        <span class="browser-address">sistema-apr.onrender.com</span>
+                                    </div>
+                                    <a
+                                        class="featured-image-link"
+                                        href="images/projetos/apr/dashboard.png"
+                                        rel="noopener noreferrer"
+                                        target="_blank"
+                                        data-carousel-open="apr"
+                                    >
+                                        <img
+                                            class="project-cover"
+                                            src="images/projetos/apr/dashboard.png"
+                                            alt="Dashboard principal do Sistema APR"
+                                            decoding="async"
+                                            loading="lazy"
+                                        >
+                                        <span class="cover-expand">Ampliar imagem ↗</span>
+                                    </a>
+                                </div>
+                                <p class="image-hint">Clique na imagem para abrir o visualizador.</p>
+                            </div>
 
-                <!-- identificar da área profissional -->
-                 <span class="hero-badge">
-                    Desenvolvimento de Sistemas
-                 </span>
+                            <!-- Conteúdo do projeto principal -->
+                            <div class="featured-project-content">
+                                <!-- CONTRIBUIÇÃO INDIVIDUAL -->
+                                <div class="project-contribution">
+                                    <h4>Minha contribuição</h4>
+                                    <p>Atuação no desenvolvimento Back-End, implementação de APIs REST, organização da arquitetura, segurança da aplicação, integração com banco de dados, testes automatizados e implantação da demonstração em nuvem.</p>
+                                </div>
 
-                 <!-- Saudação inicial -->
+                                <!-- TECNOLOGIAS DA APR -->
+                                <div class="project-technologies">
+                                    <h4>Tecnologias utilizadas</h4>
+                                    <ul class="technology-list">
+                                        <li>PHP 8.5</li>
+                                        <li>Laravel 13</li>
+                                        <li>Laravel Sanctum</li>
+                                        <li>PostgreSQL 18</li>
+                                        <li>SQLite</li>
+                                        <li>HTML5</li>
+                                        <li>CSS3</li>
+                                        <li>JavaScript</li>
+                                        <li>PHPUnit</li>
+                                        <li>Docker</li>
+                                        <li>Render</li>
+                                        <li>Git e GitHub</li>
+                                    </ul>
+                                </div>
 
-                 <p class="hero intro">
-                    Olá, eu sou
-                 </p>
+                                <!-- INDICADORES DO PROJETO -->
+                                <div class="project-metrics">
+                                    <h4>Resultados registrados</h4>
+                                    <dl class="metrics-grid">
+                                        <div class="metric-card">
+                                            <dt>Testes aprovados</dt>
+                                            <dd>490</dd>
+                                        </div>
+                                        <div class="metric-card">
+                                            <dt>Asserções</dt>
+                                            <dd>3.163</dd>
+                                        </div>
+                                        <div class="metric-card">
+                                            <dt>Ambientes catalogados</dt>
+                                            <dd>58</dd>
+                                        </div>
+                                        <div class="metric-card">
+                                            <dt>Modelos de riscos</dt>
+                                            <dd>60</dd>
+                                        </div>
+                                        <div class="metric-card">
+                                            <dt>Categorias de riscos</dt>
+                                            <dd>19</dd>
+                                        </div>
+                                        <div class="metric-card">
+                                            <dt>Falhas na última suíte</dt>
+                                            <dd>0</dd>
+                                        </div>
+                                    </dl>
+                                    <p class="metrics-note">Indicadores registrados na documentação do projeto em 1 de dezembro de 2026.</p>
+                                </div>
 
-                 <!-- Área de atuação -->
+                                <!-- FUNCIONALIDADES -->
+                                <div class="project-features">
+                                    <h4>Principais funcionalidades</h4>
+                                    <ul class="feature-list">
+                                        <li>Autenticação e autorização de usuários.</li>
+                                        <li>Cadastro e gerenciamento de clientes.</li>
+                                        <li>Criação, edição, consulta e exclusão de APRs.</li>
+                                        <li>Catálogo pesquisável de ambientes e modelos de riscos.</li>
+                                        <li>Identificação exclusiva dos documentos.</li>
+                                        <li>Histórico e reutilização de APRs anteriores.</li>
+                                        <li>Impressão e exportação em PDF pelo navegador.</li>
+                                    </ul>
+                                </div>
 
-                 <p class="hero-subtitle">
-                    Desenvolvimento Back-End
-                 </p>
+                                <!-- DIFERENCIAIS TÉCNICOS -->
+                                <div class="project-differentials">
+                                    <h4>Diferenciais técnicos</h4>
+                                    <ul class="feature-list">
+                                        <li>API REST em Laravel.</li>
+                                        <li>Arquitetura organizada em camadas.</li>
+                                        <li>Validação e isolamento dos dados dos usuários.</li>
+                                        <li>Transações e controle de concorrência.</li>
+                                        <li>Testes automatizados e de regressão.</li>
+                                        <li>Controles de segurança em múltiplas camadas.</li>
+                                        <li>Implantação em nuvem com Docker e Render.</li>
+                                    </ul>
+                                </div>
 
-                 <!-- Apresentação profissional -->
+                                <!-- Aviso de finalidade educacional -->
+                                <p class="project-notice">Projeto acadêmico em evolução. A demonstração deve ser utilizada apenas com dados fictícios e não substitui avaliações profissionais de riscos.</p>
+                            </div>
+                        </article>
+                    </div>
 
-                 <p class="hero-description">
-                    Sou estudante de Desenvolvimento de Sistemas,
-                    com interesse em desenvolvimento Back-End,
-                    APIs REST, bancos de dados e na construção
-                    de soluções tecnológicas.
-                 </p>
+                    <!-- DEMAIS PROJETOS NO GITHUB -->
+                    <div class="github-projects">
+                        <div class="github-projects-content">
+                            <span class="section-label">Mais projetos</span>
+                            <h3>Explore meus repositórios.</h3>
+                            <p>Outros projetos acadêmicos e pessoais, APIs REST, sistemas Back-End e estudos de programação estão disponíveis no meu perfil do GitHub.</p>
+                        </div>
+                        <a
+                            class="btn btn-dark"
+                            href="https://github.com/caiomarcellino11?tab=repositories"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                        >Ver todos os repositórios ↗</a>
+                    </div>
+                </div>
+            </section>
 
-                 <!-- Links de acesso Rápido -->
-                  <div class="hero-buttons">
-                    <!-- links internos para projetos-->
-                     <a href="#projetos"
-                        class="btn btn-primary">
-                        Ver meus Projetos
-                    </a>
+            <!-- INTERESSES PESSOAIS -->
+            <section id="interesses" class="interests">
+                <div class="container">
+                    <!-- Cabeçalho da seção -->
+                    <div class="section-header">
+                        <span class="section-label">05 — Interesses pessoais</span>
+                        <h2>Meus interesses</h2>
 
-                    <!-- Link externo para o github -->
-                     <a href="https://github.com/caiomarcellino11"
-                     class="_blank"
-                     rel="noopener noreferrer">
-                     GitHub
-                    </a>
-                    
-                  </div>
+                        <!-- Linha decorativa -->
+                        <span class="section-divider" aria-hidden="true"></span>
+                    </div>
 
-                 
+                    <!-- Container dos cards de interesses -->
+                    <div class="interests-grid">
+                        <!-- INTERESSE 01 - TECNOLOGIA -->
+                        <article class="interest-card">
+                            <!-- Elemento visual decorativo -->
+                            <span class="interest-icon" aria-hidden="true">01</span>
+                            <h3>Tecnologia e inovação</h3>
+                            <p>Explorar novas ferramentas e entender como funcionam.</p>
+                        </article>
 
+                        <!-- INTERESSE 02 - SEGURANÇA -->
+                        <article class="interest-card">
+                            <span class="interest-icon" aria-hidden="true">02</span>
+                            <h3>Segurança de software</h3>
+                            <p>Aprender a proteger dados e aplicações.</p>
+                        </article>
 
+                        <!-- INTERESSE 03 - APRENDIZADO -->
+                        <article class="interest-card">
+                            <span class="interest-icon" aria-hidden="true">03</span>
+                            <h3>Aprendizado contínuo</h3>
+                            <p>Estudar e colocar novos conhecimentos em prática.</p>
+                        </article>
 
-    </section>
+                        <!-- INTERESSE 04 - RESOLUÇÃO DE PROBLEMAS -->
+                        <article class="interest-card">
+                            <span class="interest-icon" aria-hidden="true">04</span>
+                            <h3>Resolução de problemas</h3>
+                            <p>Transformar problemas em soluções por meio do código.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
 
-    </main>
+            <!-- CONTATO E REDES PROFISSIONAIS -->
+            <section id="contato" class="contact">
+                <div class="container">
+                    <!-- Cabeçalho da seção -->
+                    <div class="section-header">
+                        <span class="section-label">06 — Contato</span>
+                        <h2>Contato</h2>
+                        <span class="section-divider" aria-hidden="true"></span>
+                        <p class="section-description">Busco uma oportunidade de estágio em desenvolvimento de sistemas. Entre em contato pelos canais abaixo.</p>
+                    </div>
 
-    <!-- =====================================
-         RODAPÉ
-    ====================================== -->
+                    <!-- Container das redes profissionais -->
+                    <div class="contact-grid">
+                        <!-- GITHUB -->
+                        <article class="contact-card">
+                            <span class="contact-icon" aria-hidden="true">
+                                <span class="tech-icon tech-github" aria-hidden="true"></span>
+                            </span>
+                            <h3>GitHub</h3>
+                            <a
+                                class="contact-link"
+                                href="https://github.com/caiomarcellino11"
+                                rel="noopener noreferrer"
+                                target="_blank"
+                                aria-label="Acessar GitHub"
+                            >Acessar GitHub</a>
+                        </article>
 
-    <footer>
+                        <!-- LINKEDIN -->
+                        <article class="contact-card">
+                            <span class="contact-icon" aria-hidden="true">
+                                <span class="tech-icon tech-linkedin" aria-hidden="true"></span>
+                            </span>
+                            <h3>LinkedIn</h3>
+                            <a
+                                class="contact-link"
+                                href="https://www.linkedin.com/in/caio-martins-8116013aa/"
+                                rel="noopener noreferrer"
+                                target="_blank"
+                                aria-label="Acessar LinkedIn"
+                            >Acessar LinkedIn</a>
+                        </article>
 
-        <!-- Desenvolveremos o rodapé posteriormente -->
+                        <!-- E-MAIL -->
+                        <article class="contact-card">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg
+                                    fill="none"
+                                    height="24"
+                                    stroke="currentColor"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    width="24"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                                    <path d="m2 6 10 7 10-7"></path>
+                                </svg>
+                            </span>
+                            <h3>E-mail</h3>
+                            <a
+                                class="contact-link"
+                                href="mailto:caio.marcellino11@gmail.com"
+                                aria-label="caio.marcellino11@gmail.com"
+                            >caio.marcellino11@gmail.com</a>
+                        </article>
+                    </div>
 
-    </footer>
+                    <!-- CURRÍCULO PROFISSIONAL -->
+                    <div class="print-card">
+                        <div class="print-content">
+                            <h3>Currículo profissional</h3>
+                            <p>Baixe meu currículo em PDF, com formação, competências, projetos e experiência profissional.</p>
+                        </div>
+                        <a
+                            class="btn btn-dark print-button"
+                            href="curriculo/caio-m-marcellino.pdf"
+                            download="caio-m-marcellino.pdf"
+                        >Baixar currículo (PDF)</a>
+                    </div>
 
-</body>
+                    <!-- IMPRESSÃO DO PORTFÓLIO -->
+                    <div class="print-card">
+                        <div class="print-content">
+                            <h3>Portfólio em PDF</h3>
+                            <p>Imprima ou salve uma versão deste portfólio em PDF para consultar posteriormente.</p>
+                        </div>
 
+                        <!-- Botão conectado ao JavaScript -->
+                        <button id="print-button" class="btn btn-primary print-button" type="button">Imprimir / Salvar em PDF</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- RODAPÉ -->
+        <footer class="footer">
+            <div class="container footer-container">
+                <!-- Informações finais -->
+                <div class="footer-bottom">
+                    <div class="footer-copyright">
+                        <p>© 2026 Caio Martins. Portfólio pessoal.</p>
+                        <p>Desenvolvido como projeto integrador do SENAI.</p>
+                    </div>
+
+                    <!-- Retornar ao início -->
+                    <a class="back-to-top" href="#inicio">Voltar ao início<span aria-hidden="true">↑</span></a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Visualizador compartilhado entre os projetos -->
+        <dialog id="image-viewer" class="image-viewer" aria-labelledby="viewer-title">
+            <div class="viewer-header">
+                <div class="viewer-identification">
+                    <strong id="viewer-title">Galeria do projeto</strong>
+                    <span id="viewer-counter" aria-live="polite"></span>
+                </div>
+                <div class="viewer-actions">
+                    <button
+                        id="viewer-fullscreen"
+                        class="viewer-button"
+                        type="button"
+                        aria-label="Ativar tela cheia"
+                        title="Tela cheia"
+                    >⛶</button>
+                    <button
+                        id="viewer-close"
+                        class="viewer-button"
+                        type="button"
+                        aria-label="Fechar visualizador"
+                        autofocus
+                        title="Fechar"
+                    >×</button>
+                </div>
+            </div>
+            <div class="viewer-stage">
+                <button id="viewer-prev" class="viewer-navigation" type="button" aria-label="Imagem anterior">❮</button>
+                <div class="viewer-image-container">
+                    <img id="viewer-image" alt="">
+                </div>
+                <button id="viewer-next" class="viewer-navigation" type="button" aria-label="Próxima imagem">❯</button>
+            </div>
+            <div class="viewer-footer">
+                <p id="viewer-caption" aria-live="polite"></p>
+                <a id="viewer-original" class="viewer-original" rel="noopener noreferrer" target="_blank">Abrir imagem original ↗</a>
+                <p id="viewer-status" role="status"></p>
+                <div id="viewer-thumbnails" class="viewer-thumbnails" aria-label="Miniaturas da galeria"></div>
+            </div>
+        </dialog>
+    </body>
 </html>
