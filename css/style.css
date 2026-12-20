@@ -2533,3 +2533,11 @@ details[open] .arrow { transform:rotate(90deg) }
     html { scroll-behavior:auto }
     .intro,.arrow,.action { animation:none!important; transition:none!important }
 }
+
+/* Demonstração do painel e tecnologia JavaScript */
+.tech-icon.tech-javascript { display: grid; place-items: center; }
+.tech-javascript b { display: flex; align-items: flex-end; justify-content: flex-end; width: 36px; height: 36px; padding: 3px; background: #f7df1e; color: #171717; font: bold 20px/1 Arial, sans-serif; border-radius: 3px; }
+.demo-video { margin: 1.75rem 0; max-width: 48rem; }
+.demo-video figcaption { font-weight: 600; margin-bottom: .75rem; }
+.demo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; background: #101010; }
+@media print { .demo-video, .render-note { display: none; } }
