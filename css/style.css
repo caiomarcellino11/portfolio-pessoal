@@ -2457,8 +2457,18 @@ main > section {
 .primary:hover { background:#b7ddec }
 #inicio.intro { display:grid; grid-template-columns:1.45fr 1fr; column-gap:5%; align-content:center; min-height:0; padding:clamp(54px,6vw,87px) 0; background:none; border:0 }
 .portrait { position:relative; width:min(88%,338px); align-self:center; justify-self:center; grid-area:1 / 2 / 5 / 3; isolation:isolate }
-.portrait img,.portrait:after { border-radius:50%; width:100%; aspect-ratio:1 }
-.portrait:after { content:""; position:absolute; inset:4% auto auto 4%; border:1px solid var(--color-primary); z-index:-1 }
+.portrait img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:50% }
+.portrait::after {
+    content: "";
+    position: absolute;
+    top: -7px;
+    right: -7px;
+    bottom: -7px;
+    left: -7px;
+    border: 1px solid var(--color-primary);
+    border-radius: 50%;
+    pointer-events: none;
+}
 .role { font-size:.85rem; letter-spacing:.105em; font-weight:700; text-transform:uppercase; align-self:end }
 .intro h1 { font-size:clamp(2.6rem,6vw,5rem); letter-spacing:-.055em; font-weight:800; line-height:1.1; margin:19px 0 23px }
 .intro p { max-width:48ch; font-size:clamp(1rem,1.45vw,1.15rem); color:#c2c5c9; text-wrap:pretty }
