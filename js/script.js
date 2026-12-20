@@ -138,7 +138,7 @@ if (viewer && typeof viewer.showModal === "function" && galleries.size) {
         activeGallery = gallery;
         previousFocus = trigger;
         title.textContent = gallery.title;
-        thumbnails.replaceChildren();
+        thumbnails.textContent = "";
         gallery.images.forEach((image, i) => {
             const button = makeButton("viewer-thumbnail", `Visualizar ${image.caption}`, "");
             const img = document.createElement("img");
@@ -237,3 +237,58 @@ if (viewer && typeof viewer.showModal === "function" && galleries.size) {
         }
     });
 }
+
+// Menu compacto com retorno do foco ao fechar pelo teclado.
+const menuButton = document.querySelector(".hamburger");
+const links = document.getElementById("links");
+function toggleLinks(open) {
+    links.classList.toggle("visible", open);
+    menuButton.setAttribute("aria-expanded", String(open));
+}
+const mobile = window.matchMedia("(max-width:760px)");
+function syncMenu() {
+    menuButton.hidden = !mobile.matches;
+    toggleLinks(false);
+}
+document.documentElement.classList.add("enhanced");
+syncMenu();
+mobile.addEventListener("change", syncMenu);
+menuButton.addEventListener("click", () => toggleLinks(!links.classList.contains("visible")));
+document.addEventListener("click", event => {
+    if (!menuButton.contains(event.target)) toggleLinks(false);
+});
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && links.classList.contains("visible")) {
+        toggleLinks(false);
+        menuButton.focus();
+    }
+});
+
+// Exemplo isolado da agenda. Todos os valores estão em minutos após a meia-noite.
+function slotMessage(start) {
+    const overlap = Math.min(start + 30, 880) - Math.max(start, 840);
+    if (overlap > 0) return `Conflito de ${overlap} minutos com o corte já marcado.`;
+    return start < 840 ? "Disponível. O atendimento termina às 14h, quando o corte começa."
+                       : "Disponível. O corte termina às 14h40, quando o novo atendimento começa.";
+}
+const slots = document.querySelectorAll("[data-start]");
+slots.forEach(slot => slot.addEventListener("click", () => {
+    slots.forEach(item => item.setAttribute("aria-pressed", String(item === slot)));
+    document.querySelector(".slots output").textContent = slotMessage(Number(slot.dataset.start));
+}));
+
+const projects = document.querySelectorAll(".work details");
+function showProject() {
+    const project = document.getElementById(location.hash.slice(1));
+    if (project?.matches(".work details")) project.open = true;
+}
+window.addEventListener("hashchange", showProject);
+showProject();
+let expanded = [];
+window.addEventListener("beforeprint", () => {
+    expanded = Array.from(projects, project => project.open);
+    projects.forEach(project => project.open = true);
+});
+window.addEventListener("afterprint", () => {
+    projects.forEach((project, i) => project.open = expanded[i]);
+});

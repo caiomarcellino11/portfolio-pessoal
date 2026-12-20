@@ -8,116 +8,204 @@
         <meta name="theme-color" content="#101010">
         <meta
             name="description"
-            content="Portfólio pessoal de Caio Martins, estudante do SESI-SP e do curso técnico em Desenvolvimento de Sistemas no SENAI, com foco em Back-End."
+            content="Projetos de Caio Martins, estudante de Desenvolvimento de Sistemas no SENAI de Americana. APIs REST com PHP, Laravel e PostgreSQL."
         >
-        <title>Caio Martins | Portfólio</title>
+        <title>Caio Martins | Desenvolvimento Back-End</title>
 
         <!-- Arquivo de estilização -->
         <link href="css/style.css" rel="stylesheet">
 
         <!-- Arquivo de funcionalidades JavaScript -->
         <script src="js/script.js" defer></script>
+        <link rel="icon" href="images/cm.svg">
+        <meta property="og:title" content="Caio Martins | Desenvolvimento Back-End">
+        <meta property="og:type" content="website">
+        <meta property="og:description" content="Conheça o Sistema APR e a Navalha Clássica, dois projetos que desenvolvi em equipe no SENAI.">
+        <meta property="og:image" content="https://caio-martins-portfolio.netlify.app/images/social.png">
+        <meta property="og:url" content="https://caio-martins-portfolio.netlify.app/">
     </head>
     <body>
         <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
-        <header class="header">
-            <div class="container header-container">
-                <!-- Logotipo -->
-                <a class="logo" href="#inicio">CM<span>.</span></a>
+        <header class="mast">
+    <div class="wrap bar">
+        <a class="mark" href="#inicio" aria-label="Caio Martins, início">CM<span>.</span></a>
+        <nav id="links" aria-label="Menu principal">
+            <a href="#projetos">Projetos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Tecnologias</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <a class="action resume" href="curriculo/caio-m-marcellino.pdf" download="caio-m-marcellino.pdf">Currículo ↓</a>
+        <button type="button" class="hamburger" aria-controls="links" aria-expanded="false" aria-label="Menu principal" hidden><span></span><span></span></button>
+    </div>
+</header>
+<main>
+    <section id="inicio" class="intro wrap">
+        <div class="portrait"><img src="images/perfil/caio-perfil.jpg" alt="Caio Martins" width="400" height="400" fetchpriority="high"></div>
+        <div class="role">Desenvolvimento Back-End</div>
+        <h1>Caio Martins<span>.</span></h1>
+        <p>Estudo Desenvolvimento de Sistemas no SENAI de Americana. Desenvolvo APIs com PHP, Laravel e PostgreSQL e busco meu primeiro estágio.</p>
+        <div class="actions">
+            <a class="action primary" href="#projetos">Ver projetos ↓</a>
+            <a class="action" href="https://github.com/caiomarcellino11" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+    </section>
+    <section class="work wrap" id="projetos">
+        <h2>Projetos em destaque</h2>
+        <details id="apr">
+            <summary><span class="number">01</span><span>Sistema APR<small>Elaboração e emissão de Análises Preliminares de Risco em PDF</small></span><span class="arrow" aria-hidden="true">↗</span></summary>
+            <div class="case">
+                <p>Desenvolvemos o sistema no SENAI para reunir os riscos, as medidas de prevenção e os responsáveis por cada atividade em um documento. A equipe pode consultar modelos de riscos e reutilizar análises anteriores.</p>
+                <h3>Minha contribuição</h3>
+                <p>Trabalhei na API REST, no controle de acesso às análises de cada usuário e na integração com o banco de dados. Também participei dos testes automatizados e da publicação no Render com Docker.</p>
+                <p class="tools">PHP · Laravel 13 · Sanctum · PostgreSQL · Docker</p>
+                <p>O projeto registra 490 testes aprovados e 3.163 asserções no README da equipe.</p>
+                <div class="actions">
+                    <a class="action primary" href="https://sistema-apr.onrender.com/" target="_blank" rel="noopener noreferrer">Abrir sistema ↗</a>
+                    <a class="action" href="https://github.com/caiomarcellino11/sistema-apr" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a>
+                </div>
+                <p class="note">Demonstração acadêmica. Use dados fictícios. A ferramenta não substitui uma avaliação profissional de riscos.</p>
+                <div class="project-gallery" data-carousel="apr" data-carousel-title="Sistema APR">
+                                <h4>Conheça o sistema</h4>
+                                <p class="gallery-description">Explore as capturas do sistema. Use as setas ou miniaturas para navegar e clique na imagem para ampliá-la.</p>
+                                <div class="gallery-grid">
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/dashboard.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/dashboard.png"
+                                                alt="Dashboard principal do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Dashboard principal</strong>
+                                            <span>Gerenciamento e consulta de APRs.</span>
+                                        </figcaption>
+                                    </figure>
 
-                <!-- Menu principal -->
-                <nav class="navbar" aria-label="Menu principal">
-                    <ul class="nav-list">
-                        <li>
-                            <a href="#sobre">Sobre</a>
-                        </li>
-                        <li>
-                            <a href="#habilidades">Stack</a>
-                        </li>
-                        <li>
-                            <a href="#formacao">Formação</a>
-                        </li>
-                        <li>
-                            <a href="#projetos">Projetos</a>
-                        </li>
-                        <li>
-                            <a href="#interesses">Interesses</a>
-                        </li>
-                        <li>
-                            <a href="#contato">Contato</a>
-                        </li>
-                    </ul>
-                </nav>
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/login.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/login.png"
+                                                alt="Interface de autenticação do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Interface de autenticação</strong>
+                                            <span>Tela de acesso ao sistema.</span>
+                                        </figcaption>
+                                    </figure>
 
-                <!-- Download do currículo -->
-                <a class="header-github" href="curriculo/caio-m-marcellino.pdf" download="caio-m-marcellino.pdf">Currículo ↓</a>
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/criar-apr.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/criar-apr.png"
+                                                alt="Criação de APR do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Criação de APR</strong>
+                                            <span>Registro das informações da análise.</span>
+                                        </figcaption>
+                                    </figure>
+
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/catalogo.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/catalogo.png"
+                                                alt="Catálogo do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Catálogo do sistema</strong>
+                                            <span>Consulta das informações catalogadas.</span>
+                                        </figcaption>
+                                    </figure>
+
+                                    <figure class="gallery-item">
+                                        <a
+                                            class="gallery-image-link"
+                                            href="images/projetos/apr/impressao.png"
+                                            rel="noopener noreferrer"
+                                            target="_blank"
+                                        >
+                                            <img
+                                                src="images/projetos/apr/impressao.png"
+                                                alt="Emissão do documento do Sistema APR"
+                                                decoding="async"
+                                                loading="lazy"
+                                            >
+                                            <span class="gallery-expand" aria-hidden="true">↗</span>
+                                        </a>
+                                        <figcaption>
+                                            <strong>Emissão do documento</strong>
+                                            <span>Impressão e exportação em PDF.</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                            </div>
             </div>
-        </header>
-
-        <!-- CONTEÚDO PRINCIPAL -->
-        <main>
-            <!-- HERO - APRESENTAÇÃO INICIAL -->
-            <section id="inicio" class="hero">
-                <div class="container hero-container">
-                    <!-- Conteúdo textual -->
-                    <div class="hero-content">
-                        <span class="hero-badge">SESI · SENAI</span>
-                        <h1>Caio Martins<span>.</span></h1>
-                        <p class="hero-subtitle">Desenvolvimento Back-End</p>
-                        <p class="hero-description">Estudo no SESI e faço o curso técnico em Desenvolvimento de Sistemas no SENAI. Meu foco é Back-End, APIs REST e bancos de dados. Gosto de aplicar o que aprendo em projetos práticos.</p>
-
-                        <!-- Botões principais -->
-                        <div class="hero-buttons">
-                            <a class="btn btn-primary" href="#projetos">Ver meus projetos</a>
-                            <a
-                                class="btn btn-dark"
-                                href="curriculo/caio-m-marcellino.pdf"
-                                download="caio-m-marcellino.pdf"
-                            >Baixar currículo</a>
-                        </div>
-
-                        <!-- Disponibilidade profissional -->
-                        <div class="hero-status">
-                            <span class="status-indicator" aria-hidden="true"></span>
-                            <span>Em busca de estágio em TI</span>
-                        </div>
-                    </div>
-
-                    <!-- Fotografia pessoal -->
-                    <div class="hero-image">
-                        <img
-                            class="profile-photo"
-                            src="images/perfil/caio-perfil.jpg"
-                            alt="Foto de perfil de Caio Martins"
-                            width="400"
-                            height="400"
-                            decoding="async"
-                        >
-                    </div>
+        </details>
+        <details id="navalha">
+            <summary><span class="number">02</span><span>Navalha Clássica<small>Agendamentos, catálogo e controle de estoque para barbearias</small></span><span class="arrow" aria-hidden="true">↗</span></summary>
+            <div class="case">
+                <p>Desenvolvi o sistema em dupla com a Beatriz, responsável pelo Front-End. A barbearia pode cadastrar clientes, definir a duração dos serviços e acompanhar os produtos usados em cada atendimento.</p>
+                <h3>Minha contribuição</h3>
+                <p>Implementei no Back-End o cálculo do valor e da duração de cada agendamento. Antes de reservar os produtos, o sistema verifica se o barbeiro está livre durante todo o atendimento.</p>
+                <p class="tools">PHP · Laravel 13 · Sanctum · PostgreSQL · Docker</p>
+                <p>O projeto registra 450 testes aprovados e 2.595 asserções no README da equipe.</p>
+                <div class="actions">
+                    <a class="action primary" href="https://navalha-classica.onrender.com/" target="_blank" rel="noopener noreferrer">Abrir sistema ↗</a>
+                    <a class="action" href="https://github.com/caiomarcellino11/navalha-classica" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a>
                 </div>
-            </section>
-
-            <!-- SOBRE MIM -->
-            <section id="sobre" class="about">
-                <div class="container">
-                    <!-- Cabeçalho da seção -->
-                    <div class="section-header">
-                        <span class="section-label">01 — Sobre mim</span>
-                        <h2>Sobre mim</h2>
-                        <span class="section-divider" aria-hidden="true"></span>
+                <fieldset class="slots">
+                    <legend>Teste a regra de horários</legend>
+                    <p>Um barbeiro já tem um corte das 14h às 14h40. Escolha o início de um novo atendimento de 30 minutos.</p>
+                    <div class="actions">
+                        <button type="button" class="action" data-start="810" aria-pressed="false">13h30</button>
+                        <button type="button" class="action" data-start="870" aria-pressed="true">14h30</button>
+                        <button type="button" class="action" data-start="880" aria-pressed="false">14h40</button>
                     </div>
+                    <output aria-live="polite">Conflito de 10 minutos com o corte já marcado.</output>
+                    <p class="note">Exemplo local com horários fictícios. Nenhuma reserva será criada.</p>
+                </fieldset>
+            </div>
+        </details>
+        <a class="all" href="https://github.com/caiomarcellino11?tab=repositories">Outros projetos no GitHub ↗</a>
+    </section>
 
-                    <!-- Biografia preparada para CSS Columns -->
-                    <div class="about-text">
-                        <p>Sou estudante de Desenvolvimento de Sistemas no SENAI e do Ensino Médio no SESI. Durante o curso, comecei a desenvolver aplicações em PHP e a trabalhar com bancos de dados relacionais.</p>
-                        <p>Nos meus projetos, busco entender como uma API funciona, como organizar o código e como testar as funcionalidades. O Sistema APR é um exemplo de como venho aplicando esses conhecimentos em equipe.</p>
-                        <p>Atualmente estudo Laravel, segurança de aplicações e testes automatizados. Busco uma oportunidade de estágio para ganhar experiência e continuar aprendendo.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- STACK E FERRAMENTAS -->
-            <section id="habilidades" class="skills">
+<section id="habilidades" class="skills">
                 <div class="container">
                     <div class="section-header">
                         <span class="section-label">02 — Stack e ferramentas</span>
@@ -310,12 +398,26 @@
                     </div>
                 </div>
             </section>
+<section id="sobre" class="about">
+                <div class="container">
+                    <!-- Cabeçalho da seção -->
+                    <div class="section-header">
+                        <span class="section-label">03 — Sobre mim</span>
+                        <h2>Sobre mim</h2>
+                        <span class="section-divider" aria-hidden="true"></span>
+                    </div>
 
-            <!-- FORMAÇÃO ACADÊMICA -->
-            <section id="formacao" class="education">
+                    <!-- Biografia preparada para CSS Columns -->
+                    <div class="about-text">
+                        <p>No SENAI de Americana, comecei a desenvolver aplicações em PHP e a trabalhar com bancos de dados relacionais. Hoje, o que mais me interessa é entender como as regras de cada projeto se traduzem em código.</p>
+                        <p>No Sistema APR, trabalhei com permissões de acesso. Na Navalha Clássica, precisei levar em conta o tempo de cada serviço para organizar os horários dos barbeiros. Essas experiências me levaram a estudar mais sobre testes automatizados e segurança de aplicações.</p>
+                    </div>
+                </div>
+            </section>
+<section id="formacao" class="education">
                 <div class="container">
                     <div class="section-header">
-                        <span class="section-label">03 — Formação acadêmica</span>
+                        <span class="section-label">04 — Formação acadêmica</span>
                         <h2>Formação</h2>
                         <span class="section-divider" aria-hidden="true"></span>
                     </div>
@@ -396,348 +498,11 @@
                     </div>
                 </div>
             </section>
-
-            <!-- PORTFÓLIO DE PROJETOS -->
-            <section id="projetos" class="projects">
-                <div class="container">
-                    <!-- Cabeçalho geral dos projetos -->
-                    <div class="section-header">
-                        <span class="section-label">04 — Portfólio</span>
-                        <h2>Projetos</h2>
-                        <span class="section-divider" aria-hidden="true"></span>
-                        <p class="section-description">Projetos acadêmicos e pessoais que desenvolvi durante minha formação.</p>
-                    </div>
-
-                    <!-- PROJETO PRINCIPAL - SISTEMA APR -->
-                    <div class="project-deck" aria-label="Projetos em destaque" tabindex="0">
-                        <article class="featured-project">
-                            <!-- Identificação do projeto principal -->
-                            <div class="featured-project-header">
-                                <span class="featured-badge">Projeto principal</span>
-                                <time datetime="2026">2026</time>
-                            </div>
-
-                            <!-- Apresentação e galeria do projeto -->
-                            <h3>Sistema de Gestão e Emissão de APR</h3>
-                            <p class="project-category">Projeto acadêmico em equipe — SENAI Americana</p>
-                            <p class="project-description">Aplicação web para organizar e emitir Análises Preliminares de Risco (APR), desenvolvida em equipe no SENAI.</p>
-                            <p class="project-description">O sistema permite cadastrar clientes, consultar ambientes e modelos de riscos, criar, editar e reutilizar APRs, além de emitir documentos para impressão ou exportação em PDF pelo navegador.</p>
-                            <div class="project-links">
-                                <a
-                                    class="btn btn-primary"
-                                    href="https://sistema-apr.onrender.com/"
-                                    rel="noopener noreferrer"
-                                    target="_blank"
-                                >Acessar demonstração</a>
-                                <a
-                                    class="btn btn-secondary"
-                                    href="https://github.com/caiomarcellino11/sistema-apr"
-                                    rel="noopener noreferrer"
-                                    target="_blank"
-                                >Ver repositório</a>
-                            </div>
-                            <div class="project-gallery" data-carousel="apr" data-carousel-title="Sistema APR">
-                                <h4>Conheça o sistema</h4>
-                                <p class="gallery-description">Explore as capturas do sistema. Use as setas ou miniaturas para navegar e clique na imagem para ampliá-la.</p>
-                                <div class="gallery-grid">
-                                    <figure class="gallery-item">
-                                        <a
-                                            class="gallery-image-link"
-                                            href="images/projetos/apr/dashboard.png"
-                                            rel="noopener noreferrer"
-                                            target="_blank"
-                                        >
-                                            <img
-                                                src="images/projetos/apr/dashboard.png"
-                                                alt="Dashboard principal do Sistema APR"
-                                                decoding="async"
-                                                loading="lazy"
-                                            >
-                                            <span class="gallery-expand" aria-hidden="true">↗</span>
-                                        </a>
-                                        <figcaption>
-                                            <strong>Dashboard principal</strong>
-                                            <span>Gerenciamento e consulta de APRs.</span>
-                                        </figcaption>
-                                    </figure>
-
-                                    <figure class="gallery-item">
-                                        <a
-                                            class="gallery-image-link"
-                                            href="images/projetos/apr/login.png"
-                                            rel="noopener noreferrer"
-                                            target="_blank"
-                                        >
-                                            <img
-                                                src="images/projetos/apr/login.png"
-                                                alt="Interface de autenticação do Sistema APR"
-                                                decoding="async"
-                                                loading="lazy"
-                                            >
-                                            <span class="gallery-expand" aria-hidden="true">↗</span>
-                                        </a>
-                                        <figcaption>
-                                            <strong>Interface de autenticação</strong>
-                                            <span>Tela de acesso ao sistema.</span>
-                                        </figcaption>
-                                    </figure>
-
-                                    <figure class="gallery-item">
-                                        <a
-                                            class="gallery-image-link"
-                                            href="images/projetos/apr/criar-apr.png"
-                                            rel="noopener noreferrer"
-                                            target="_blank"
-                                        >
-                                            <img
-                                                src="images/projetos/apr/criar-apr.png"
-                                                alt="Criação de APR do Sistema APR"
-                                                decoding="async"
-                                                loading="lazy"
-                                            >
-                                            <span class="gallery-expand" aria-hidden="true">↗</span>
-                                        </a>
-                                        <figcaption>
-                                            <strong>Criação de APR</strong>
-                                            <span>Registro das informações da análise.</span>
-                                        </figcaption>
-                                    </figure>
-
-                                    <figure class="gallery-item">
-                                        <a
-                                            class="gallery-image-link"
-                                            href="images/projetos/apr/catalogo.png"
-                                            rel="noopener noreferrer"
-                                            target="_blank"
-                                        >
-                                            <img
-                                                src="images/projetos/apr/catalogo.png"
-                                                alt="Catálogo do sistema do Sistema APR"
-                                                decoding="async"
-                                                loading="lazy"
-                                            >
-                                            <span class="gallery-expand" aria-hidden="true">↗</span>
-                                        </a>
-                                        <figcaption>
-                                            <strong>Catálogo do sistema</strong>
-                                            <span>Consulta das informações catalogadas.</span>
-                                        </figcaption>
-                                    </figure>
-
-                                    <figure class="gallery-item">
-                                        <a
-                                            class="gallery-image-link"
-                                            href="images/projetos/apr/impressao.png"
-                                            rel="noopener noreferrer"
-                                            target="_blank"
-                                        >
-                                            <img
-                                                src="images/projetos/apr/impressao.png"
-                                                alt="Emissão do documento do Sistema APR"
-                                                decoding="async"
-                                                loading="lazy"
-                                            >
-                                            <span class="gallery-expand" aria-hidden="true">↗</span>
-                                        </a>
-                                        <figcaption>
-                                            <strong>Emissão do documento</strong>
-                                            <span>Impressão e exportação em PDF.</span>
-                                        </figcaption>
-                                    </figure>
-                                </div>
-                            </div>
-                            <div class="featured-project-image print-project-cover">
-                                <div class="browser-window">
-                                    <div class="browser-toolbar" aria-hidden="true">
-                                        <div class="browser-controls">
-                                            <span class="browser-dot dot-red"></span>
-                                            <span class="browser-dot dot-yellow"></span>
-                                            <span class="browser-dot dot-green"></span>
-                                        </div>
-                                        <span class="browser-address">sistema-apr.onrender.com</span>
-                                    </div>
-                                    <a
-                                        class="featured-image-link"
-                                        href="images/projetos/apr/dashboard.png"
-                                        rel="noopener noreferrer"
-                                        target="_blank"
-                                        data-carousel-open="apr"
-                                    >
-                                        <img
-                                            class="project-cover"
-                                            src="images/projetos/apr/dashboard.png"
-                                            alt="Dashboard principal do Sistema APR"
-                                            decoding="async"
-                                            loading="lazy"
-                                        >
-                                        <span class="cover-expand">Ampliar imagem ↗</span>
-                                    </a>
-                                </div>
-                                <p class="image-hint">Clique na imagem para abrir o visualizador.</p>
-                            </div>
-
-                            <!-- Conteúdo do projeto principal -->
-                            <div class="featured-project-content">
-                                <!-- CONTRIBUIÇÃO INDIVIDUAL -->
-                                <div class="project-contribution">
-                                    <h4>Minha contribuição</h4>
-                                    <p>Atuação no desenvolvimento Back-End, implementação de APIs REST, organização da arquitetura, segurança da aplicação, integração com banco de dados, testes automatizados e implantação da demonstração em nuvem.</p>
-                                </div>
-
-                                <!-- TECNOLOGIAS DA APR -->
-                                <div class="project-technologies">
-                                    <h4>Tecnologias utilizadas</h4>
-                                    <ul class="technology-list">
-                                        <li>PHP 8.5</li>
-                                        <li>Laravel 13</li>
-                                        <li>Laravel Sanctum</li>
-                                        <li>PostgreSQL 18</li>
-                                        <li>SQLite</li>
-                                        <li>HTML5</li>
-                                        <li>CSS3</li>
-                                        <li>JavaScript</li>
-                                        <li>PHPUnit</li>
-                                        <li>Docker</li>
-                                        <li>Render</li>
-                                        <li>Git e GitHub</li>
-                                    </ul>
-                                </div>
-
-                                <!-- INDICADORES DO PROJETO -->
-                                <div class="project-metrics">
-                                    <h4>Resultados registrados</h4>
-                                    <dl class="metrics-grid">
-                                        <div class="metric-card">
-                                            <dt>Testes aprovados</dt>
-                                            <dd>490</dd>
-                                        </div>
-                                        <div class="metric-card">
-                                            <dt>Asserções</dt>
-                                            <dd>3.163</dd>
-                                        </div>
-                                        <div class="metric-card">
-                                            <dt>Ambientes catalogados</dt>
-                                            <dd>58</dd>
-                                        </div>
-                                        <div class="metric-card">
-                                            <dt>Modelos de riscos</dt>
-                                            <dd>60</dd>
-                                        </div>
-                                        <div class="metric-card">
-                                            <dt>Categorias de riscos</dt>
-                                            <dd>19</dd>
-                                        </div>
-                                        <div class="metric-card">
-                                            <dt>Falhas na última suíte</dt>
-                                            <dd>0</dd>
-                                        </div>
-                                    </dl>
-                                    <p class="metrics-note">Indicadores registrados na documentação do projeto em 1 de dezembro de 2026.</p>
-                                </div>
-
-                                <!-- FUNCIONALIDADES -->
-                                <div class="project-features">
-                                    <h4>Principais funcionalidades</h4>
-                                    <ul class="feature-list">
-                                        <li>Autenticação e autorização de usuários.</li>
-                                        <li>Cadastro e gerenciamento de clientes.</li>
-                                        <li>Criação, edição, consulta e exclusão de APRs.</li>
-                                        <li>Catálogo pesquisável de ambientes e modelos de riscos.</li>
-                                        <li>Identificação exclusiva dos documentos.</li>
-                                        <li>Histórico e reutilização de APRs anteriores.</li>
-                                        <li>Impressão e exportação em PDF pelo navegador.</li>
-                                    </ul>
-                                </div>
-
-                                <!-- DIFERENCIAIS TÉCNICOS -->
-                                <div class="project-differentials">
-                                    <h4>Diferenciais técnicos</h4>
-                                    <ul class="feature-list">
-                                        <li>API REST em Laravel.</li>
-                                        <li>Arquitetura organizada em camadas.</li>
-                                        <li>Validação e isolamento dos dados dos usuários.</li>
-                                        <li>Transações e controle de concorrência.</li>
-                                        <li>Testes automatizados e de regressão.</li>
-                                        <li>Controles de segurança em múltiplas camadas.</li>
-                                        <li>Implantação em nuvem com Docker e Render.</li>
-                                    </ul>
-                                </div>
-
-                                <!-- Aviso de finalidade educacional -->
-                                <p class="project-notice">Projeto acadêmico em evolução. A demonstração deve ser utilizada apenas com dados fictícios e não substitui avaliações profissionais de riscos.</p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- DEMAIS PROJETOS NO GITHUB -->
-                    <div class="github-projects">
-                        <div class="github-projects-content">
-                            <span class="section-label">Mais projetos</span>
-                            <h3>Explore meus repositórios.</h3>
-                            <p>Outros projetos acadêmicos e pessoais, APIs REST, sistemas Back-End e estudos de programação estão disponíveis no meu perfil do GitHub.</p>
-                        </div>
-                        <a
-                            class="btn btn-dark"
-                            href="https://github.com/caiomarcellino11?tab=repositories"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                        >Ver todos os repositórios ↗</a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- INTERESSES PESSOAIS -->
-            <section id="interesses" class="interests">
+<section id="contato" class="contact">
                 <div class="container">
                     <!-- Cabeçalho da seção -->
                     <div class="section-header">
-                        <span class="section-label">05 — Interesses pessoais</span>
-                        <h2>Meus interesses</h2>
-
-                        <!-- Linha decorativa -->
-                        <span class="section-divider" aria-hidden="true"></span>
-                    </div>
-
-                    <!-- Container dos cards de interesses -->
-                    <div class="interests-grid">
-                        <!-- INTERESSE 01 - TECNOLOGIA -->
-                        <article class="interest-card">
-                            <!-- Elemento visual decorativo -->
-                            <span class="interest-icon" aria-hidden="true">01</span>
-                            <h3>Tecnologia e inovação</h3>
-                            <p>Explorar novas ferramentas e entender como funcionam.</p>
-                        </article>
-
-                        <!-- INTERESSE 02 - SEGURANÇA -->
-                        <article class="interest-card">
-                            <span class="interest-icon" aria-hidden="true">02</span>
-                            <h3>Segurança de software</h3>
-                            <p>Aprender a proteger dados e aplicações.</p>
-                        </article>
-
-                        <!-- INTERESSE 03 - APRENDIZADO -->
-                        <article class="interest-card">
-                            <span class="interest-icon" aria-hidden="true">03</span>
-                            <h3>Aprendizado contínuo</h3>
-                            <p>Estudar e colocar novos conhecimentos em prática.</p>
-                        </article>
-
-                        <!-- INTERESSE 04 - RESOLUÇÃO DE PROBLEMAS -->
-                        <article class="interest-card">
-                            <span class="interest-icon" aria-hidden="true">04</span>
-                            <h3>Resolução de problemas</h3>
-                            <p>Transformar problemas em soluções por meio do código.</p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <!-- CONTATO E REDES PROFISSIONAIS -->
-            <section id="contato" class="contact">
-                <div class="container">
-                    <!-- Cabeçalho da seção -->
-                    <div class="section-header">
-                        <span class="section-label">06 — Contato</span>
+                        <span class="section-label">05 — Contato</span>
                         <h2>Contato</h2>
                         <span class="section-divider" aria-hidden="true"></span>
                         <p class="section-description">Busco uma oportunidade de estágio em desenvolvimento de sistemas. Entre em contato pelos canais abaixo.</p>
@@ -828,9 +593,7 @@
                 </div>
             </section>
         </main>
-
-        <!-- RODAPÉ -->
-        <footer class="footer">
+<footer class="footer">
             <div class="container footer-container">
                 <!-- Informações finais -->
                 <div class="footer-bottom">
